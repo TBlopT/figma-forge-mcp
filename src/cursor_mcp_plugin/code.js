@@ -4639,7 +4639,7 @@ async function bxImageFillCached(params) {
 // ---------- prototyping: interactions and flows ----------
 // spec: { on: click|hover|press|timeout|enter|leave, timeout(s), to, nav: CHANGE_TO|NAVIGATE|SCROLL_TO|OVERLAY|BACK, anim: SMART_ANIMATE|DISSOLVE|INSTANT|SCROLL_ANIMATE, duration(s), easing: [x1,y1,x2,y2] | "EASE_OUT" ... }
 function bxReaction(r) {
-  var triggers = { click: "ON_CLICK", hover: "WHILE_HOVERING", press: "WHILE_PRESSING", timeout: "AFTER_TIMEOUT", enter: "MOUSE_ENTER", leave: "MOUSE_LEAVE", tap: "ON_PRESS" };
+  var triggers = { click: "ON_CLICK", hover: "ON_HOVER", press: "ON_PRESS", timeout: "AFTER_TIMEOUT", enter: "MOUSE_ENTER", leave: "MOUSE_LEAVE", tap: "ON_PRESS" };
   var trigger = { type: triggers[r.on] || r.on };
   if (trigger.type === "AFTER_TIMEOUT") trigger.timeout = r.timeout || 1;
   if (trigger.type === "MOUSE_ENTER" || trigger.type === "MOUSE_LEAVE") { trigger.delay = r.delay || 0; }
