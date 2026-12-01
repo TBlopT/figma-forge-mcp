@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A1F2E"/><stop offset="1" stop-color="#18111B"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFB38A" stop-opacity="0.3"/><stop offset="1" stop-color="#FFB38A" stop-opacity="0"/></radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2B3E"/><stop offset="1" stop-color="#261C29"/></linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFC3A0"/><stop offset="1" stop-color="#FFB38A"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="40" stdDeviation="40" flood-color="#000" flood-opacity="0.5"/></filter>
+    <filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <circle cx="1350" cy="540" r="520" fill="url(#glow)"/>
+  <g font-family="'Unbounded','Segoe UI',system-ui,sans-serif" fill="#FFF1E6" font-weight="300">
+    <text x="140" y="430" font-size="150" letter-spacing="-6">figma</text>
+    <text x="140" y="590" font-size="150" letter-spacing="-6">forge</text>
+  </g>
+  <g font-family="'Inter','Segoe UI',system-ui,sans-serif">
+    <text x="146" y="690" fill="#C8AFA8" font-size="40">Design-grade Figma from your AI agent.</text>
+    <text x="146" y="750" fill="#9A8587" font-size="30">Layouts in one call · variables · variants · Smart Animate</text>
+  </g>
+  <g filter="url(#soft)">
+    <rect x="1080" y="250" width="560" height="430" rx="40" fill="#211824" stroke="#FFF" stroke-opacity="0.06" transform="rotate(-6 1360 465)"/>
+    <rect x="1060" y="240" width="560" height="430" rx="40" fill="url(#card)" stroke="#FFF" stroke-opacity="0.08"/>
+  </g>
+  <rect x="1084" y="264" width="512" height="220" rx="26" fill="#1A131D"/>
+  <g transform="translate(1340 374)">
+    <rect x="-15" y="-61" width="30" height="30" rx="5" transform="rotate(45 0 -46)" fill="#29C5F6" filter="url(#g)" opacity="0.8"/>
+    <rect x="-15" y="-61" width="30" height="30" rx="5" transform="rotate(45 0 -46)" fill="#29C5F6"/>
+    <rect x="-61" y="-15" width="30" height="30" rx="5" transform="rotate(45 -46 0)" fill="#F2EEE8"/>
+    <rect x="31" y="-15" width="30" height="30" rx="5" transform="rotate(45 46 0)" fill="#F2EEE8"/>
+    <rect x="-15" y="31" width="30" height="30" rx="5" transform="rotate(45 0 46)" fill="#F59E0B" filter="url(#g)" opacity="0.8"/>
+    <rect x="-15" y="31" width="30" height="30" rx="5" transform="rotate(45 0 46)" fill="#F59E0B"/>
+  </g>
+  <rect x="1104" y="514" width="290" height="20" rx="10" fill="#FFF1E6" fill-opacity="0.9"/>
+  <rect x="1104" y="550" width="400" height="13" rx="6.5" fill="#C8AFA8" fill-opacity="0.55"/>
+  <rect x="1104" y="576" width="330" height="13" rx="6.5" fill="#C8AFA8" fill-opacity="0.55"/>
+  <rect x="1420" y="600" width="176" height="48" rx="24" fill="url(#cta)"/>
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="26">
+    <rect x="980" y="760" width="740" height="72" rx="36" fill="#1A131D" stroke="#FFF" stroke-opacity="0.08"/>
+    <circle cx="1020" cy="796" r="7" fill="#29C5F6"/>
+    <text x="1046" y="805" fill="#C8AFA8">build_tree · set_reactions · run_code</text>
+  </g>
+</svg>

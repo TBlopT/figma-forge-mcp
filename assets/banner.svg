@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Figma Forge — design-grade Figma from your AI agent">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A1F2E"/>
+      <stop offset="1" stop-color="#18111B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB38A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFB38A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A2B3E"/>
+      <stop offset="1" stop-color="#261C29"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC3A0"/>
+      <stop offset="1" stop-color="#FFB38A"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="led" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="930" cy="200" r="260" fill="url(#glow)"/>
+
+  <!-- wordmark -->
+  <g font-family="'Unbounded','Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif">
+    <text x="80" y="176" fill="#FFF1E6" font-size="76" font-weight="300" letter-spacing="-3">figma</text>
+    <text x="80" y="256" fill="#FFF1E6" font-size="76" font-weight="300" letter-spacing="-3">forge</text>
+  </g>
+  <g font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif">
+    <text x="82" y="310" fill="#C8AFA8" font-size="22">Design-grade Figma from your AI agent.</text>
+    <text x="82" y="342" fill="#9A8587" font-size="17">Whole layouts in one call · variables · variants · Smart Animate prototypes</text>
+  </g>
+
+  <!-- stacked frames -->
+  <g filter="url(#soft)">
+    <rect x="780" y="86" width="330" height="250" rx="26" fill="#211824" stroke="#FFFFFF" stroke-opacity="0.06" transform="rotate(-6 945 211)"/>
+    <rect x="770" y="80" width="330" height="250" rx="26" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+  <!-- card content -->
+  <rect x="786" y="96" width="298" height="128" rx="16" fill="#1A131D"/>
+  <!-- component glyph -->
+  <g transform="translate(935 160)">
+    <rect x="-9" y="-37" width="18" height="18" rx="3" transform="rotate(45 0 -28)" fill="#29C5F6"/>
+    <rect x="-9" y="-37" width="18" height="18" rx="3" transform="rotate(45 0 -28)" fill="#29C5F6" filter="url(#led)" opacity="0.8"/>
+    <rect x="-37" y="-9" width="18" height="18" rx="3" transform="rotate(45 -28 0)" fill="#F2EEE8"/>
+    <rect x="19" y="-9" width="18" height="18" rx="3" transform="rotate(45 28 0)" fill="#F2EEE8"/>
+    <rect x="-9" y="19" width="18" height="18" rx="3" transform="rotate(45 0 28)" fill="#F59E0B"/>
+    <rect x="-9" y="19" width="18" height="18" rx="3" transform="rotate(45 0 28)" fill="#F59E0B" filter="url(#led)" opacity="0.8"/>
+  </g>
+  <rect x="798" y="242" width="170" height="12" rx="6" fill="#FFF1E6" fill-opacity="0.9"/>
+  <rect x="798" y="264" width="230" height="8" rx="4" fill="#C8AFA8" fill-opacity="0.55"/>
+  <rect x="798" y="280" width="190" height="8" rx="4" fill="#C8AFA8" fill-opacity="0.55"/>
+  <rect x="980" y="290" width="104" height="28" rx="14" fill="url(#cta)"/>
+
+  <!-- auto-layout spacing marks -->
+  <g stroke="#FFB38A" stroke-opacity="0.7" stroke-width="1.5">
+    <line x1="1120" y1="96" x2="1120" y2="224"/>
+    <line x1="1114" y1="96" x2="1126" y2="96"/>
+    <line x1="1114" y1="224" x2="1126" y2="224"/>
+  </g>
+  <text x="1134" y="165" fill="#FFB38A" font-family="'JetBrains Mono',Consolas,monospace" font-size="13">fill</text>
+
+  <!-- agent prompt chip -->
+  <g font-family="'JetBrains Mono',Consolas,monospace" font-size="14">
+    <rect x="690" y="346" width="420" height="40" rx="20" fill="#1A131D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <circle cx="712" cy="366" r="4" fill="#29C5F6"/>
+    <text x="726" y="371" fill="#C8AFA8">build_tree · set_reactions · run_code</text>
+  </g>
+</svg>

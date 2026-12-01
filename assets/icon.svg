@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A2B3E"/><stop offset="1" stop-color="#1A131D"/></linearGradient>
+    <filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <rect x="1" y="1" width="126" height="126" rx="29" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g transform="translate(64 64)">
+    <rect x="-11" y="-45" width="22" height="22" rx="4" transform="rotate(45 0 -34)" fill="#29C5F6" filter="url(#g)" opacity="0.8"/>
+    <rect x="-11" y="-45" width="22" height="22" rx="4" transform="rotate(45 0 -34)" fill="#29C5F6"/>
+    <rect x="-45" y="-11" width="22" height="22" rx="4" transform="rotate(45 -34 0)" fill="#F2EEE8"/>
+    <rect x="23" y="-11" width="22" height="22" rx="4" transform="rotate(45 34 0)" fill="#F2EEE8"/>
+    <rect x="-11" y="23" width="22" height="22" rx="4" transform="rotate(45 0 34)" fill="#F59E0B" filter="url(#g)" opacity="0.8"/>
+    <rect x="-11" y="23" width="22" height="22" rx="4" transform="rotate(45 0 34)" fill="#F59E0B"/>
+  </g>
+</svg>
